@@ -1,0 +1,6 @@
+{
+  "name": "DISASTERX AI",
+  "description": "ISRO Earth Observation Satellite-Powered Agentic AI Disaster Intelligence, Georeferencing, Damage Assessment, and Emergency Response Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
